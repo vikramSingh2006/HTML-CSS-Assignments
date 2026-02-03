@@ -1,0 +1,52 @@
+*{
+  margin : 0px;
+}
+
+
+footer{
+  position :fixed;
+  bottom : 0;
+  height : 50px;
+  width : 100%;
+}
+.button-box{
+  display : flex;
+  justify-content : center;
+  align-items: center;
+  gap : 20px;
+  height : 50px;
+  bottom: 10px;
+}
+button{
+  height : 30px;
+  width : 80px;
+  size : large;
+  border-radius :8px;
+  border : none;
+
+}
+
+#red{
+  background-color : red;
+}
+#yellow{
+  background-color : yellow
+}
+#black{
+  background-color : black;
+  color : white;
+}
+#purple{
+  background-color : purple;
+}
+#green {
+  background-color : green;
+}
+#blue {
+  background-color  : blue;
+  color : white;
+}
+#default{
+  background-color : orange;
+
+}
